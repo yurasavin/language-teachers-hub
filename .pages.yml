@@ -1,0 +1,85 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+- name: directory
+  label: Teachers
+  type: file
+  path: directory.json
+  fields:
+  - name: teachers
+    label: Teachers
+    type: object
+    list: true
+    fields:
+    - name: name
+      label: Full name
+      type: string
+      required: true
+    - name: languages
+      label: Teaching languages
+      type: string
+      required: true
+      list: true
+    - name: timezone
+      label: Location and time zone
+      type: string
+      required: true
+    - name: rate
+      label: Lesson fees
+      type: string
+      required: true
+    - name: email
+      label: Contact email
+      type: string
+      required: true
+    - name: bio
+      label: About the teacher
+      type: text
+      required: true
+    - name: photo
+      label: Portrait
+      type: image
+      required: false
+- name: founder
+  label: Featured coach
+  type: file
+  path: founder.json
+  fields:
+  - name: name
+    label: Full name
+    type: string
+    required: true
+  - name: languages
+    label: Teaching languages
+    type: string
+    required: true
+    list: true
+  - name: timezone
+    label: Location and time zone
+    type: string
+    required: true
+  - name: rate
+    label: Lesson fees
+    type: string
+    required: true
+  - name: email
+    label: Contact email
+    type: string
+    required: true
+  - name: bio
+    label: About the teacher
+    type: text
+    required: true
+  - name: photo
+    label: Portrait
+    type: image
+    required: false
+  - name: tagline
+    label: Headline
+    type: string
+    required: true
+  - name: linkedin
+    label: LinkedIn profile (HTTPS)
+    type: string
+    required: true
