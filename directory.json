@@ -1,0 +1,77 @@
+{
+  "teachers": [
+    {
+      "name": "Francesco Volpi",
+      "languages": [
+        "Italian",
+        "English",
+        "Spanish"
+      ],
+      "timezone": "Italy (GMT+1)",
+      "rate": "From €28 / hr",
+      "email": "francesco.volpi@languageteachershub.org",
+      "bio": "Native Italian educator specializing in expressive conversation, cultural fluency, and structured grammar for intermediate and advanced learners.",
+      "photo": "/uploads/francesco-portrait.svg"
+    },
+    {
+      "name": "Chris Bargery",
+      "languages": [
+        "English"
+      ],
+      "timezone": "UK (GMT)",
+      "rate": "From €35 / hr",
+      "email": "chris.bargery@languageteachershub.org",
+      "bio": "British English coach focusing on natural spoken fluency, pronunciation refinement, and confident communication for international professionals.",
+      "photo": "/uploads/chris-portrait.svg"
+    },
+    {
+      "name": "Virginie Picquet",
+      "languages": [
+        "French",
+        "English",
+        "Spanish"
+      ],
+      "timezone": "France (GMT+1)",
+      "rate": "From €30 / hr",
+      "email": "virginie.picquet@languageteachershub.org",
+      "bio": "Trilingual French instructor helping adult learners build effortless conversational flow, DELF/DALF readiness, and nuanced vocabulary.",
+      "photo": "/uploads/virginie-portrait.svg"
+    },
+    {
+      "name": "Lulie",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "timezone": "Ecuador (GMT-5)",
+      "rate": "From €20 / hr",
+      "email": "lulie@languageteachershub.org",
+      "bio": "Warm, patient bilingual teacher offering practical Spanish and English conversation sessions tailored to Americas and European afternoon schedules.",
+      "photo": ""
+    },
+    {
+      "name": "Yitz Ostrov",
+      "languages": [
+        "English",
+        "Hebrew"
+      ],
+      "timezone": "Israel (GMT+2)",
+      "rate": "From €30 / hr",
+      "email": "yitz.ostrov@languageteachershub.org",
+      "bio": "Experienced Hebrew and English instructor guiding students from foundational reading and everyday dialogue to professional fluency.",
+      "photo": "/uploads/yitz-portrait.svg"
+    },
+    {
+      "name": "Karen Andresen",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "timezone": "Mexico (GMT-6)",
+      "rate": "From €24 / hr",
+      "email": "karen.andresen@languageteachershub.org",
+      "bio": "Dedicated English and Spanish educator focusing on clear communication, listening comprehension, and real-world vocabulary for adult learners.",
+      "photo": "/uploads/karen-portrait.svg"
+    }
+  ]
+}
