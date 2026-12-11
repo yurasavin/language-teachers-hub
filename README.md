@@ -1,17 +1,39 @@
 # Language Teachers Hub
 
-## Публикация с редактированием через Pages CMS
+A directory of independent language teachers. Visitors can filter teachers by language, compare hourly rates, and contact a teacher about lessons.
 
-1. Распакуйте исходники в отдельный репозиторий GitHub, включая скрытый файл `.pages.yml`.
-2. В Cloudflare Dashboard откройте Workers & Pages, создайте проект **Pages** и выберите подключение существующего Git-репозитория. Выберите ветку с исходниками, например main.
-3. Настройки сборки: Framework preset — None, Build command — `python3 build.py`, Build output directory — `dist`. Корневая папка — корень репозитория. Запустите деплой.
-4. Откройте https://app.pagescms.org, подключите тот же репозиторий и ветку. Пригласите владельца как редактора. Раздел Teachers позволяет добавлять и редактировать карточки, Featured coach — менять данные основательницы. Для загрузки портрета используйте поле Portrait. Сохранение запускает публикацию.
-5. После первой публикации откройте адрес pages.dev из панели проекта и проверьте переходы, фильтры и контакты.
+[Visit the directory](https://language-teachers-hub.pages.dev) · [Open Pages CMS](https://app.pagescms.org/github/yurasavin/language-teachers-hub/main)
 
-## Отдельная статическая копия
+## Edit teacher profiles
 
-Готовый ZIP для предварительного просмотра можно загрузить в отдельный проект Pages с Direct Upload. Для сайта с автообновлением из редактора используйте Git-интеграцию с первого деплоя.
+1. Open **Teachers** in Pages CMS. Select a teacher by name to edit their profile, or use **Add item** at the bottom of the teacher list to create one. To edit the founder’s profile, open **Featured coach**.
+2. Choose the teaching languages and UTC offset. Under **Lesson fees**, enter a whole-number hourly rate and select a currency. Add a separate rate for each language if needed.
+3. Use **Portrait** to upload a photo or select one from the media library. To replace an existing portrait, remove it from the field and select the new image.
+4. Select **Save**. When Cloudflare finishes building the site, open the public directory and check the updated profile.
 
-## Локальная проверка
+## Preview locally
 
-В каталоге проекта выполните `python3 build.py`, затем `python3 -m http.server 8000 --directory dist` и откройте http://localhost:8000. Для сборки нужен Python 3.9+. Внешних пакетов нет.
+The build uses Python 3.9 or later and the Python standard library. From the repository root, run:
+
+```sh
+python3 build.py
+python3 -m http.server 8000 --directory dist
+```
+
+Open [the local preview](http://localhost:8000). After editing the source files, rerun the build and refresh the page.
+
+## Deploy with Cloudflare Pages
+
+Cloudflare Pages builds and publishes the directory whenever a change reaches `main`. To set up another deployment, connect the GitHub repository to a Pages project and use these settings.
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Framework preset | None |
+| Build command | `python3 build.py` |
+| Build output directory | `dist` |
+| Root directory | Repository root (leave blank) |
+
+Connect Pages CMS to the same repository and branch. The `.pages.yml` file defines the editing forms and media directory. Invite editors from **Collaborators**. After the first deployment, open the project's `pages.dev` address and check navigation, language filters, and contact links.
+
+For a standalone copy, build the site locally and upload the contents of `dist/` to a separate Pages project using **Direct Upload**. For automatic updates from Pages CMS, choose Git integration when creating the project.
