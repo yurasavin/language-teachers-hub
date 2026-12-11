@@ -92,14 +92,14 @@
       "fees": [
         {
           "amount": 30,
-          "currency": "EUR",
+          "currency": "USD",
           "language": "All languages",
           "starting": true
         }
       ],
       "email": "yitz.ostrov@languageteachershub.org",
       "bio": "Experienced Hebrew and English instructor guiding students from foundational reading and everyday dialogue to professional fluency.",
-      "photo": "/uploads/yitz-portrait.svg"
+      "photo": "/uploads/Yitz Ostrov.jpg"
     },
     {
       "name": "Karen Andresen",
