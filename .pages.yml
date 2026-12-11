@@ -10,29 +10,32 @@ content:
   - name: teachers
     label: Teachers
     type: object
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name}'
     fields:
     - name: name
       label: Full name
       type: string
       required: true
     - name: languages
-      label: Teaching languages
+      component: languages
+    - name: location
+      label: Location
       type: string
-      required: true
-      list: true
+      description: City or country as it should appear on the site.
     - name: timezone
-      label: Location and time zone
-      type: string
-      required: true
-    - name: rate
-      label: Lesson fees
-      type: string
-      required: true
+      component: zone
+    - name: fees
+      component: fees
     - name: email
       label: Contact email
       type: string
       required: true
+      pattern:
+        regex: ^[^\s@]+@[^\s@]+\.[^\s@]+$
+        message: Enter an email address such as name@example.com.
     - name: bio
       label: About the teacher
       type: text
@@ -51,22 +54,22 @@ content:
     type: string
     required: true
   - name: languages
-    label: Teaching languages
+    component: languages
+  - name: location
+    label: Location
     type: string
-    required: true
-    list: true
+    description: City or country as it should appear on the site.
   - name: timezone
-    label: Location and time zone
-    type: string
-    required: true
-  - name: rate
-    label: Lesson fees
-    type: string
-    required: true
+    component: zone
+  - name: fees
+    component: fees
   - name: email
     label: Contact email
     type: string
     required: true
+    pattern:
+      regex: ^[^\s@]+@[^\s@]+\.[^\s@]+$
+      message: Enter an email address such as name@example.com.
   - name: bio
     label: About the teacher
     type: text
@@ -83,3 +86,239 @@ content:
     label: LinkedIn profile (HTTPS)
     type: string
     required: true
+components:
+  languages:
+    label: Teaching languages
+    type: select
+    required: true
+    options:
+      values:
+      - American Sign Language
+      - Arabic
+      - Armenian
+      - Bengali
+      - British Sign Language
+      - Bulgarian
+      - Burmese
+      - Cantonese
+      - Catalan
+      - Chinese
+      - Croatian
+      - Czech
+      - Danish
+      - Dutch
+      - English
+      - Estonian
+      - Finnish
+      - French
+      - Georgian
+      - German
+      - Greek
+      - Hebrew
+      - Hindi
+      - Hungarian
+      - Icelandic
+      - Indonesian
+      - Irish
+      - Italian
+      - Japanese
+      - Javanese
+      - Kazakh
+      - Korean
+      - Latvian
+      - Lithuanian
+      - Malay
+      - Mandarin
+      - Norwegian
+      - Other
+      - Persian
+      - Polish
+      - Portuguese
+      - Romanian
+      - Russian
+      - Serbian
+      - Slovak
+      - Slovenian
+      - Spanish
+      - Swahili
+      - Swedish
+      - Tagalog
+      - Tamil
+      - Thai
+      - Turkish
+      - Ukrainian
+      - Urdu
+      - Uzbek
+      - Vietnamese
+      multiple: true
+      min: 1
+  zone:
+    label: Time zone (UTC offset)
+    type: select
+    options:
+      values:
+      - UTC-12:00
+      - UTC-11:00
+      - UTC-10:00
+      - UTC-09:30
+      - UTC-09:00
+      - UTC-08:00
+      - UTC-07:00
+      - UTC-06:00
+      - UTC-05:00
+      - UTC-04:00
+      - UTC-03:30
+      - UTC-03:00
+      - UTC-02:00
+      - UTC-01:00
+      - UTC
+      - UTC+01:00
+      - UTC+02:00
+      - UTC+03:00
+      - UTC+03:30
+      - UTC+04:00
+      - UTC+04:30
+      - UTC+05:00
+      - UTC+05:30
+      - UTC+05:45
+      - UTC+06:00
+      - UTC+06:30
+      - UTC+07:00
+      - UTC+08:00
+      - UTC+08:45
+      - UTC+09:00
+      - UTC+09:30
+      - UTC+10:00
+      - UTC+10:30
+      - UTC+11:00
+      - UTC+12:00
+      - UTC+12:45
+      - UTC+13:00
+      - UTC+13:45
+      - UTC+14:00
+      placeholder: Choose a UTC offset
+    description: Choose the current offset for your location. Update it when your
+      clocks change.
+  fees:
+    label: Lesson fees
+    type: object
+    list:
+      min: 1
+      collapsible:
+        summary: '{amount} {currency} · {language}'
+    required: true
+    fields:
+    - name: amount
+      label: Hourly amount (whole number)
+      type: number
+      required: true
+      options:
+        min: 0
+      description: Enter a whole number, for example 28.
+    - name: currency
+      label: Currency
+      type: select
+      required: true
+      default: EUR
+      options:
+        values:
+        - EUR
+        - USD
+        - GBP
+        - AUD
+        - BRL
+        - CAD
+        - CHF
+        - CNY
+        - CZK
+        - DKK
+        - GEL
+        - HKD
+        - HUF
+        - IDR
+        - ILS
+        - INR
+        - JPY
+        - KRW
+        - MXN
+        - NOK
+        - NZD
+        - PLN
+        - RON
+        - RUB
+        - SEK
+        - SGD
+        - THB
+        - TRY
+        - UAH
+        - ZAR
+        - value: unspecified
+          label: Unspecified
+    - name: language
+      label: Applies to
+      type: select
+      default: All languages
+      options:
+        values:
+        - All languages
+        - American Sign Language
+        - Arabic
+        - Armenian
+        - Bengali
+        - British Sign Language
+        - Bulgarian
+        - Burmese
+        - Cantonese
+        - Catalan
+        - Chinese
+        - Croatian
+        - Czech
+        - Danish
+        - Dutch
+        - English
+        - Estonian
+        - Finnish
+        - French
+        - Georgian
+        - German
+        - Greek
+        - Hebrew
+        - Hindi
+        - Hungarian
+        - Icelandic
+        - Indonesian
+        - Irish
+        - Italian
+        - Japanese
+        - Javanese
+        - Kazakh
+        - Korean
+        - Latvian
+        - Lithuanian
+        - Malay
+        - Mandarin
+        - Norwegian
+        - Other
+        - Persian
+        - Polish
+        - Portuguese
+        - Romanian
+        - Russian
+        - Serbian
+        - Slovak
+        - Slovenian
+        - Spanish
+        - Swahili
+        - Swedish
+        - Tagalog
+        - Tamil
+        - Thai
+        - Turkish
+        - Ukrainian
+        - Urdu
+        - Uzbek
+        - Vietnamese
+    - name: starting
+      label: Starting price (“From”)
+      type: boolean
+      default: false
