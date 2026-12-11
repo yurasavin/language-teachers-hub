@@ -46,8 +46,7 @@
       "timezone": "Ecuador (GMT-5)",
       "rate": "From €20 / hr",
       "email": "lulie@languageteachershub.org",
-      "bio": "Warm, patient bilingual teacher offering practical Spanish and English conversation sessions tailored to Americas and European afternoon schedules.",
-      "photo": ""
+      "bio": "Warm, patient bilingual teacher offering practical Spanish and English conversation sessions tailored to Americas and European afternoon schedules."
     },
     {
       "name": "Yitz Ostrov",
@@ -72,6 +71,17 @@
       "email": "karen.andresen@languageteachershub.org",
       "bio": "Dedicated English and Spanish educator focusing on clear communication, listening comprehension, and real-world vocabulary for adult learners.",
       "photo": "/uploads/karen-portrait.svg"
+    },
+    {
+      "name": "Yura",
+      "languages": [
+        "French"
+      ],
+      "timezone": "bla",
+      "rate": "12",
+      "email": "asd",
+      "bio": "ksdkskdksd",
+      "photo": "/uploads/IMG_20240707_203503_831.jpg"
     }
   ]
 }
