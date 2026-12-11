@@ -19,8 +19,25 @@ def render(template, values):
     return re.sub(r"\{\{(\w+)\}\}", lambda match: values[match[1]], template)
 
 
+def lesson_fee(fee):
+    amount = fee["amount"]
+    if type(amount) is not int or amount < 0:
+        raise ValueError(f"Hourly amount must be a nonnegative whole number: {amount!r}")
+    currency = fee["currency"]
+    symbols = {"EUR": "€", "GBP": "£", "USD": "US$", "unspecified": ""}
+    price = f"{symbols[currency]}{amount}" if currency in symbols else f"{amount} {currency}"
+    language = fee.get("language")
+    prefix = f"{language}: " if language and language != "All languages" else ""
+    return prefix + ("From " if fee.get("starting") else "") + price + " / hr"
+
+
 def profile(template, entry, flags):
     values = {key: escape(str(value)) for key, value in entry.items()}
+    if "fees" in entry:
+        values["rate"] = escape(" — ".join(lesson_fee(fee) for fee in entry["fees"]))
+    location = entry.get("location", "")
+    zone = entry.get("timezone", "")
+    values["timezone"] = escape(f"{location} ({zone})" if location and zone else location or zone)
     languages = [lang.strip() for lang in entry["languages"] if lang.strip()]
     values["languages"] = escape(", ".join(languages))
     values["badges"] = " ".join(
