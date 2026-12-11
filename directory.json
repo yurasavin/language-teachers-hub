@@ -7,38 +7,38 @@
         "English",
         "Spanish"
       ],
-      "email": "francesco.volpi@languageteachershub.org",
-      "bio": "Native Italian educator specializing in expressive conversation, cultural fluency, and structured grammar for intermediate and advanced learners.",
-      "photo": "/uploads/francesco-portrait.svg",
       "location": "Italy",
       "timezone": "UTC+01:00",
       "fees": [
         {
-          "language": "All languages",
           "amount": 28,
           "currency": "EUR",
+          "language": "All languages",
           "starting": true
         }
-      ]
+      ],
+      "email": "francesco.volpi@languageteachershub.org",
+      "bio": "Native Italian educator specializing in expressive conversation, cultural fluency, and structured grammar for intermediate and advanced learners.",
+      "photo": "/uploads/francesco-portrait.svg"
     },
     {
       "name": "Chris Bargery",
       "languages": [
         "English"
       ],
-      "email": "chris.bargery@languageteachershub.org",
-      "bio": "British English coach focusing on natural spoken fluency, pronunciation refinement, and confident communication for international professionals.",
-      "photo": "/uploads/chris-portrait.svg",
       "location": "UK",
       "timezone": "UTC",
       "fees": [
         {
-          "language": "All languages",
           "amount": 35,
           "currency": "EUR",
+          "language": "All languages",
           "starting": true
         }
-      ]
+      ],
+      "email": "chris.bargery@languageteachershub.org",
+      "bio": "British English coach focusing on natural spoken fluency, pronunciation refinement, and confident communication for international professionals.",
+      "photo": "/uploads/chris-portrait.svg"
     },
     {
       "name": "Virginie Picquet",
@@ -47,19 +47,19 @@
         "English",
         "Spanish"
       ],
-      "email": "virginie.picquet@languageteachershub.org",
-      "bio": "Trilingual French instructor helping adult learners build effortless conversational flow, DELF/DALF readiness, and nuanced vocabulary.",
-      "photo": "/uploads/virginie-portrait.svg",
       "location": "France",
       "timezone": "UTC+01:00",
       "fees": [
         {
-          "language": "All languages",
           "amount": 30,
           "currency": "EUR",
+          "language": "All languages",
           "starting": true
         }
-      ]
+      ],
+      "email": "virginie.picquet@languageteachershub.org",
+      "bio": "Trilingual French instructor helping adult learners build effortless conversational flow, DELF/DALF readiness, and nuanced vocabulary.",
+      "photo": "/uploads/virginie-portrait.svg"
     },
     {
       "name": "Lulie",
@@ -67,18 +67,18 @@
         "English",
         "Spanish"
       ],
-      "email": "lulie@languageteachershub.org",
-      "bio": "Warm, patient bilingual teacher offering practical Spanish and English conversation sessions tailored to Americas and European afternoon schedules.",
       "location": "Ecuador",
       "timezone": "UTC-05:00",
       "fees": [
         {
-          "language": "All languages",
           "amount": 20,
           "currency": "EUR",
+          "language": "All languages",
           "starting": true
         }
-      ]
+      ],
+      "email": "lulie@languageteachershub.org",
+      "bio": "Warm, patient bilingual teacher offering practical Spanish and English conversation sessions tailored to Americas and European afternoon schedules."
     },
     {
       "name": "Yitz Ostrov",
@@ -86,19 +86,19 @@
         "English",
         "Hebrew"
       ],
-      "email": "yitz.ostrov@languageteachershub.org",
-      "bio": "Experienced Hebrew and English instructor guiding students from foundational reading and everyday dialogue to professional fluency.",
-      "photo": "/uploads/yitz-portrait.svg",
       "location": "Israel",
       "timezone": "UTC+02:00",
       "fees": [
         {
-          "language": "All languages",
           "amount": 30,
           "currency": "EUR",
+          "language": "All languages",
           "starting": true
         }
-      ]
+      ],
+      "email": "yitz.ostrov@languageteachershub.org",
+      "bio": "Experienced Hebrew and English instructor guiding students from foundational reading and everyday dialogue to professional fluency.",
+      "photo": "/uploads/yitz-portrait.svg"
     },
     {
       "name": "Karen Andresen",
@@ -106,37 +106,19 @@
         "English",
         "Spanish"
       ],
-      "email": "karen.andresen@languageteachershub.org",
-      "bio": "Dedicated English and Spanish educator focusing on clear communication, listening comprehension, and real-world vocabulary for adult learners.",
-      "photo": "/uploads/karen-portrait.svg",
       "location": "Mexico",
       "timezone": "UTC-06:00",
       "fees": [
         {
-          "language": "All languages",
           "amount": 24,
           "currency": "EUR",
+          "language": "All languages",
           "starting": true
         }
-      ]
-    },
-    {
-      "name": "Yura",
-      "languages": [
-        "French"
       ],
-      "email": "yurij.savin@ivelum.com",
-      "bio": "ksdkskdksd",
-      "photo": "/uploads/IMG_20240707_203503_831.jpg",
-      "location": "bla",
-      "fees": [
-        {
-          "language": "All languages",
-          "amount": 12,
-          "currency": "unspecified",
-          "starting": false
-        }
-      ]
+      "email": "karen.andresen@languageteachershub.org",
+      "bio": "Dedicated English and Spanish educator focusing on clear communication, listening comprehension, and real-world vocabulary for adult learners.",
+      "photo": "/uploads/karen-portrait.svg"
     }
   ]
 }
