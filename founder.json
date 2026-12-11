@@ -4,25 +4,25 @@
     "English",
     "Spanish"
   ],
-  "email": "jackiejames.teacher@gmail.com",
-  "bio": "English Coach with an educational background in Linguistics and Psychoanalysis, widely experienced as an English/Spanish Translator and Interpreter. Specialized in working in business environments helping professionals improve their English language skills while preparing for job interviews and career development.",
-  "photo": "/uploads/jackie-portrait.svg",
-  "tagline": "English for professionals and Spanish conversation for adults",
-  "linkedin": "https://www.linkedin.com/in/jackieguiter/",
   "location": "Spain",
   "timezone": "UTC+01:00",
   "fees": [
     {
-      "language": "English",
       "amount": 38,
       "currency": "EUR",
-      "starting": false
+      "language": "English",
+      "starting": true
     },
     {
-      "language": "Spanish",
       "amount": 20,
       "currency": "EUR",
-      "starting": false
+      "language": "Spanish",
+      "starting": true
     }
-  ]
+  ],
+  "email": "jackiejames.teacher@gmail.com",
+  "bio": "English Coach with an educational background in Linguistics and Psychoanalysis, widely experienced as an English/Spanish Translator and Interpreter. Specialized in working in business environments helping professionals improve their English language skills while preparing for job interviews and career development.",
+  "photo": "/uploads/Jackie in blue_Lloret de Mar.jpg",
+  "tagline": "English for professionals and Spanish conversation for adults",
+  "linkedin": "https://www.linkedin.com/in/jackieguiter/"
 }
