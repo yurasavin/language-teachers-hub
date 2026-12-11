@@ -31,14 +31,13 @@
       "fees": [
         {
           "amount": 35,
-          "currency": "EUR",
+          "currency": "GBP",
           "language": "All languages",
           "starting": true
         }
       ],
       "email": "chris.bargery@languageteachershub.org",
-      "bio": "British English coach focusing on natural spoken fluency, pronunciation refinement, and confident communication for international professionals.",
-      "photo": "/uploads/chris-portrait.svg"
+      "bio": "British English coach focusing on natural spoken fluency, pronunciation refinement, and confident communication for international professionals."
     },
     {
       "name": "Virginie Picquet",
