@@ -138,6 +138,27 @@
       ],
       "email": "kelleenfarrell@gmail.com",
       "bio": "Kelleen is an experienced educator with over two decades of classroom and online teaching expertise. She holds a Bachelor of Arts in Biology and a Master of Arts in Math Education.\n\nThroughout her 21-year career in public and higher education, Kelleen taught mathematics, science, and computer skills at the junior high, high school, and college levels, including serving as a high school teacher in California's Paradise Unified School District. \n\nFollowing her retirement from traditional classroom instruction and relocation to Mexico, she transitioned into online language education, teaching English to international students while navigating the process of learning a new language herself. \n\nKnown for her compassionate, patient, and good-humored teaching style, she draws on her diverse STEM and language background to help learners build confidence and practical skills."
+    },
+    {
+      "name": "Ivana Radojevic",
+      "languages": [
+        "English",
+        "French",
+        "Serbian"
+      ],
+      "location": "Serbia",
+      "timezone": "UTC+07:00",
+      "fees": [
+        {
+          "amount": 25,
+          "currency": "USD",
+          "language": "French",
+          "starting": true
+        }
+      ],
+      "email": "ivanar85@gmail.com",
+      "bio": "Ivana Radojević is an experienced online French tutor on Verbling based in Serbia, specializing in personalized lessons for beginners and students aged 13 and older.\n\nHolding a Master's degree in teaching French, she brings over a decade of classroom and private tutoring experience to her digital courses. Fluent in French, English, Portuguese, and Serbian, she adapts her teaching methods to match each student's individual learning goals.",
+      "photo": "/uploads/Ivana Radojevic.jpg"
     }
   ]
 }
