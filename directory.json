@@ -120,6 +120,24 @@
       "email": "karen.andresen@languageteachershub.org",
       "bio": "Dedicated English and Spanish educator focusing on clear communication, listening comprehension, and real-world vocabulary for adult learners.\n\n- English for Medical Professionals",
       "photo": "/uploads/Karen Andresen.jpg"
+    },
+    {
+      "name": "Kelleen E. Farrell",
+      "languages": [
+        "English"
+      ],
+      "location": "USA",
+      "timezone": "UTC-08:00",
+      "fees": [
+        {
+          "amount": 15,
+          "currency": "USD",
+          "language": "All languages",
+          "starting": true
+        }
+      ],
+      "email": "kelleenfarrell@gmail.com",
+      "bio": "Kelleen is an experienced educator with over two decades of classroom and online teaching expertise. She holds a Bachelor of Arts in Biology and a Master of Arts in Math Education.\n\nThroughout her 21-year career in public and higher education, Kelleen taught mathematics, science, and computer skills at the junior high, high school, and college levels, including serving as a high school teacher in California's Paradise Unified School District. \n\nFollowing her retirement from traditional classroom instruction and relocation to Mexico, she transitioned into online language education, teaching English to international students while navigating the process of learning a new language herself. \n\nKnown for her compassionate, patient, and good-humored teaching style, she draws on her diverse STEM and language background to help learners build confidence and practical skills."
     }
   ]
 }
