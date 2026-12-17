@@ -62,7 +62,10 @@ def profile(template, entry, flags):
         path = ROOT / photo.lstrip("/")
         if not path.resolve().is_relative_to(ROOT / "uploads") or not path.is_file():
             raise ValueError(f"Missing portrait for {entry['name']}: {photo}")
-        values["portrait"] = f'<img src="/{escape(photo.lstrip("/"))}" alt="{values["name"]}" class="w-full h-full object-cover">'
+        values["portrait"] = (
+            f'<img src="/{escape(photo.lstrip("/"))}" alt="{values["name"]}" '
+            'class="w-full h-full object-cover" loading="lazy" decoding="async">'
+        )
     else:
         initials = "".join(part[0] for part in entry["name"].split()[:2])
         if len(initials) == 1:
