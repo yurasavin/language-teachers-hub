@@ -33,6 +33,19 @@ def lesson_fee(fee):
 
 def profile(template, entry, flags):
     values = {key: escape(str(value)) for key, value in entry.items()}
+    website = entry.get("website")
+    if website:
+        if urlsplit(website).scheme != "https":
+            raise ValueError(f"Use an HTTPS website link for {entry['name']}")
+        values["website"] = (
+            '<a href="' + escape(website, quote=True) + '" target="_blank" rel="noopener noreferrer" '
+            'class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-stone-300 '
+            'bg-white hover:bg-sand text-navy text-xs font-semibold transition-colors">'
+            "Visit Website"
+            "</a>"
+        )
+    else:
+        values["website"] = ""
     if "fees" in entry:
         values["rate"] = escape(" — ".join(lesson_fee(fee) for fee in entry["fees"]))
     location = entry.get("location", "")

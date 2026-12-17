@@ -9,7 +9,8 @@ A directory of independent language teachers. Visitors can filter teachers by la
 1. Open **Teachers** in Pages CMS. Select a teacher by name to edit their profile, or use **Add item** at the bottom of the teacher list to create one. To edit the founder’s profile, open **Featured coach**.
 2. Choose the teaching languages and UTC offset. Under **Lesson fees**, enter a whole-number hourly rate and select a currency. Add a separate rate for each language if needed.
 3. Use **Portrait** to upload a photo or select one from the media library. To replace an existing portrait, remove it from the field and select the new image.
-4. Select **Save**. When Cloudflare finishes building the site, open the public directory and check the updated profile.
+4. Optionally enter a teacher's HTTPS website. A **Visit Website** button appears for that profile.
+5. Select **Save**. When Cloudflare finishes building the site, open the public directory and check the updated profile.
 
 ## Preview locally
 

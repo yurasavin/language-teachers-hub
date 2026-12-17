@@ -36,6 +36,11 @@ content:
       pattern:
         regex: ^[^\s@]+@[^\s@]+\.[^\s@]+$
         message: Enter an email address such as name@example.com.
+    - name: website
+      label: Website (HTTPS)
+      type: string
+      required: false
+      description: Add a secure website link to show a Visit Website button.
     - name: bio
       label: About the teacher
       type: text
@@ -70,6 +75,11 @@ content:
     pattern:
       regex: ^[^\s@]+@[^\s@]+\.[^\s@]+$
       message: Enter an email address such as name@example.com.
+  - name: website
+    label: Website (HTTPS)
+    type: string
+    required: false
+    description: Add a secure website link to show a Visit Website button.
   - name: bio
     label: About the teacher
     type: text
