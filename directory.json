@@ -38,6 +38,7 @@
         }
       ],
       "email": "chris.bargery@languageteachershub.org",
+      "website": "https://chrisbargery.com/",
       "bio": "British English coach focusing on natural spoken fluency, pronunciation refinement, and confident communication for international professionals.\n\n- General English\n- Cambridge Exam Preparation:  FCE, CAE & CPE\n- Bespoke Classes \n",
       "photo": "/uploads/maxresdefault.jpg"
     },
@@ -59,7 +60,8 @@
         }
       ],
       "email": "virginie.picquet@languageteachershub.org",
-      "bio": "Trilingual French instructor helping adult learners build effortless conversational flow, DELF/DALF readiness, and nuanced vocabulary.",
+      "website": "Remraamlanguages.com",
+      "bio": "Virginie’s extensive experience teaching French in British and international schools\nfor over 25 years, combined with her multilingual background, provides her with a\nstrong foundation for language coaching.\n\nBilingual in French and English, she particularly enjoys helping adults and\nprofessionals develop their French language skills, build confidence in speaking, and\ncommunicate more effectively in both professional and everyday situations. \n\nShe also teaches Spanish to beginners and specializes in preparing secondary school\nstudents for French GCSE and IGCSE examinations.",
       "photo": "/uploads/Virginie Picquet.png"
     },
     {
@@ -121,24 +123,6 @@
       "email": "karen.andresen@languageteachershub.org",
       "bio": "Dedicated English and Spanish educator focusing on clear communication, listening comprehension, and real-world vocabulary for adult learners.\n\n- English for Medical Professionals",
       "photo": "/uploads/Karen Andresen.jpg"
-    },
-    {
-      "name": "Kelleen E. Farrell",
-      "languages": [
-        "English"
-      ],
-      "location": "USA",
-      "timezone": "UTC-08:00",
-      "fees": [
-        {
-          "amount": 15,
-          "currency": "USD",
-          "language": "All languages",
-          "starting": true
-        }
-      ],
-      "email": "kelleenfarrell@gmail.com",
-      "bio": "Kelleen is an experienced educator with over two decades of classroom and online teaching expertise. She holds a Bachelor of Arts in Biology and a Master of Arts in Math Education.\n\nThroughout her 21-year career in public and higher education, Kelleen taught mathematics, science, and computer skills at the junior high, high school, and college levels, including serving as a high school teacher in California's Paradise Unified School District. \n\nFollowing her retirement from traditional classroom instruction and relocation to Mexico, she transitioned into online language education, teaching English to international students while navigating the process of learning a new language herself. \n\nKnown for her compassionate, patient, and good-humored teaching style, she draws on her diverse STEM and language background to help learners build confidence and practical skills."
     },
     {
       "name": "Ivana Radojevic",
