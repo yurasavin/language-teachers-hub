@@ -4,6 +4,7 @@ A directory of independent language teachers. Visitors can filter teachers by la
 
 [Visit the directory](https://language-teachers-hub.pages.dev) · [Open Pages CMS](https://app.pagescms.org/github/yurasavin/language-teachers-hub/main)
 
+
 ## Edit teacher profiles
 
 1. Open **Teachers** in Pages CMS. Select a teacher by name to edit their profile, or use **Add item** at the bottom of the teacher list to create one. To edit the founder’s profile, open **Featured coach**.
