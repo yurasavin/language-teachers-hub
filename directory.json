@@ -185,6 +185,25 @@
       "email": "gary.moore.us@gmail.com",
       "bio": "Gary Moore is a Florida-based Executive English Coach and certified TESOL/TEFL tutor with a background in corporate operations, legal studies, and media communications.\n\nHe holds a Level 5 180-hour TEFL certificate (CELTA equivalent), a 160-hour advanced TEFL certificate, and a 30-hour Business English certification. He has taught online since 2020 on platforms including Verbling, EF English First, Busuu, and Twenix.\n\nHe earned an Associate of Science in Legal Assisting/Paralegal Studies from Eastern Florida State College, a Bachelor of Applied Science from the University of Central Florida, and completed postgraduate courses in media communications at Regent's University London.\n\n• Teaching Style: Focuses on natural, conversational sessions with no rigid placement tests or sales pitches, specializing in upper-advanced learners, business English, interview prep, and accent reduction.",
       "photo": "/uploads/Gary Moore.jpg"
+    },
+    {
+      "name": "Edward (Ned) Wiggins",
+      "languages": [
+        "English"
+      ],
+      "location": "UK",
+      "timezone": "UTC",
+      "fees": [
+        {
+          "amount": 29,
+          "currency": "EUR",
+          "language": "All languages",
+          "starting": true
+        }
+      ],
+      "email": "nedwiggins@yahoo.co.uk",
+      "bio": "Edward (Ned) Wiggins is a CELTA-qualified British English tutor with a BA (Hons) in Hispanic Studies from the University of Nottingham. He has taught over 2,400 lessons online. \n\nFluent in English, French, and Spanish, Ned specializes in Business, Academic, and Medical English, accent reduction, and exam preparation for IELTS and OET.",
+      "photo": "/uploads/Edward Wiggins.jpg"
     }
   ]
 }
