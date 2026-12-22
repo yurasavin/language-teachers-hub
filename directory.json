@@ -145,6 +145,27 @@
       "email": "ivanar85@gmail.com",
       "bio": "Ivana Radojević is an experienced online French tutor on Verbling based in Serbia, specializing in personalized lessons for beginners and students aged 13 and older.\n\nHolding a Master's degree in teaching French, she brings over a decade of classroom and private tutoring experience to her digital courses. Fluent in French, English, Portuguese, and Serbian, she adapts her teaching methods to match each student's individual learning goals.",
       "photo": "/uploads/Ivana Radojevic.jpg"
+    },
+    {
+      "name": "Valentina Giurni",
+      "languages": [
+        "Italian",
+        "Spanish",
+        "English"
+      ],
+      "location": "Italy",
+      "timezone": "UTC+01:00",
+      "fees": [
+        {
+          "amount": 33,
+          "currency": "EUR",
+          "language": "All languages",
+          "starting": true
+        }
+      ],
+      "email": "valegiurni@gmail.com",
+      "bio": "Valentina Giurni is a certified Italian tutor based near Rome with over a decade of experience teaching international students.\n\nShe holds a DITALS Level II certification from the University for Foreigners of Siena. She specializes in action-oriented, fully immersive Italian lessons.\n\nShe brings a global perspective to her virtual classroom, having previously lived in both Spain and Argentina.\n\nThrough personalized study plans that blend grammar, music, and video, she helps students build lasting confidence and fluency.",
+      "photo": "/uploads/Valentina.jpeg"
     }
   ]
 }
