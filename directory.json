@@ -166,6 +166,25 @@
       "email": "valegiurni@gmail.com",
       "bio": "Valentina Giurni is a certified Italian tutor based near Rome with over a decade of experience teaching international students.\n\nShe holds a DITALS Level II certification from the University for Foreigners of Siena. She specializes in action-oriented, fully immersive Italian lessons.\n\nShe brings a global perspective to her virtual classroom, having previously lived in both Spain and Argentina.\n\nThrough personalized study plans that blend grammar, music, and video, she helps students build lasting confidence and fluency.",
       "photo": "/uploads/Valentina.jpeg"
+    },
+    {
+      "name": "Gary Moore",
+      "languages": [
+        "English"
+      ],
+      "location": "USA",
+      "timezone": "UTC-05:00",
+      "fees": [
+        {
+          "amount": 50,
+          "currency": "USD",
+          "language": "All languages",
+          "starting": false
+        }
+      ],
+      "email": "gary.moore.us@gmail.com",
+      "bio": "Gary Moore is a Florida-based Executive English Coach and certified TESOL/TEFL tutor with a background in corporate operations, legal studies, and media communications.\n\nHe holds a Level 5 180-hour TEFL certificate (CELTA equivalent), a 160-hour advanced TEFL certificate, and a 30-hour Business English certification. He has taught online since 2020 on platforms including Verbling, EF English First, Busuu, and Twenix.\n\nHe earned an Associate of Science in Legal Assisting/Paralegal Studies from Eastern Florida State College, a Bachelor of Applied Science from the University of Central Florida, and completed postgraduate courses in media communications at Regent's University London.\n\n• Teaching Style: Focuses on natural, conversational sessions with no rigid placement tests or sales pitches, specializing in upper-advanced learners, business English, interview prep, and accent reduction.",
+      "photo": "/uploads/Gary Moore.jpg"
     }
   ]
 }
